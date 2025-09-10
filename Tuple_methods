@@ -1,0 +1,7 @@
+tup1=(1,2,3,4,5)
+tup2=('a','b','c')
+del tup2
+print('tup2 deleted')
+print(tup1.count(2))
+print(len(tup1))
+print(tup1.index(4))

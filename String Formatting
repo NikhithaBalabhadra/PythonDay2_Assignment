@@ -1,0 +1,7 @@
+name="  nikhitha balabhadra  "
+cleaned_name=name.strip()
+title_name=cleaned_name.title()
+first_name=title_name.split()[0]
+print("Original:",name)
+print("Cleaned & Title Case:",title_name)
+print("First Name:",first_name)

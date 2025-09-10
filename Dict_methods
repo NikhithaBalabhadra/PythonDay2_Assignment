@@ -1,0 +1,27 @@
+dict1={"prod_id":1,"prod_name":"Tv","price":45000,"brand":"sony"}
+'''
+print(dict1)
+print("Keys:")
+print(dict1.keys())
+print(dict1.keys())
+for x in dict1:
+    print(x,end=' ,')
+print("\nValues: ")
+
+for x in dict1:
+    print(dict1[x],end=' ,')
+print("\nValues: ")
+print("Values:")
+
+print(dict1.values())
+for x,y in dict1.items():
+    print(x,y)
+'''
+dict1['price']=60000
+print(dict1)
+dict1['color']='black'
+print(dict1)
+dict1.pop('color')
+dict1.popitem()
+print(dict1)
+

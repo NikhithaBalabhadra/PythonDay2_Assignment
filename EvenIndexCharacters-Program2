@@ -1,0 +1,6 @@
+n=input()
+str=""
+for x in n:
+    if(n.index(x)%2==0):
+        str=str+x
+print (str)

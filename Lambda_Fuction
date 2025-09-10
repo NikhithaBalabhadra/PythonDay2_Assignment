@@ -1,0 +1,33 @@
+'''
+x=lambda a:a+10
+print(x(10))
+
+y=lambda a,b:a+b
+print(y(10,20))
+
+l1=['alice','Bob','Charles']
+l1.sort()
+print(l1)
+
+l1.sort(key=lambda s:s.lower())
+print(l1)
+
+people=[{"name":"Alice","age":30},
+        {"name":"Bob","age":25}]
+people.sort(key=lambda x:x["age"])
+print(people)
+'''
+'''
+from functools import reduce
+nums=[10,20,30,40,50]
+square=list(map(lambda x:x*x,nums))
+evens=list(filter(lambda x:x%2==0,nums))
+sum=reduce(lambda a,b:a+b,nums)
+print(square)
+print(evens)
+print(sum)
+'''
+
+pairs=[(1,'b'),(3,'c'),(2,'a')]
+pairs.sort(key=lambda t:t[0])
+print(pairs)
